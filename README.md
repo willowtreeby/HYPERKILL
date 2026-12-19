@@ -1,8 +1,12 @@
 # HYPERKILL
 
-## Latest Update — December 12, 2026
+## Latest Update — December 19, 2026
 
-Documented the current `HYPERKILL.sb3` Scratch prototype, its implemented menu and arena elements, and the intended game rules and fighter ranks. The README distinguishes these intended features from gameplay systems that are not implemented yet.
+Updated the Scratch project with player movement controls and basic conditional NPC movement. The player can move with W, A, S, and D while the arena is active. The NPC now has a loop that moves it 2 steps when its x-position is below 50 and it is more than 40 steps from the player.
+
+## Previous Update — December 12, 2026
+
+Documented the Scratch prototype, its menu and arena elements, and the intended game rules and fighter ranks.
 
 HYPERKILL is a Scratch gun-game project. The playable game is intended to support matches against an NPC or another player.
 
@@ -27,8 +31,8 @@ HYPERKILL is a Scratch gun-game project. The playable game is intended to suppor
 
 ## Current Scratch Project
 
-The project file is [`HYPERKILL.sb3`](./HYPERKILL.sb3). It currently contains a title screen, a play button, a 1v1 selection button, an arena backdrop, and player and NPC sprites. The player and NPC appear when the arena backdrop is selected.
+The project file is [`HYPERKILL.sb3`](./HYPERKILL.sb3). It contains a title screen, a play button, a 1v1 selection button, an arena backdrop, and player and NPC sprites. The player and NPC appear when the arena backdrop is selected. While the arena is active, the player moves using W, A, S, and D. The NPC has basic conditional movement: it moves 2 steps when its x-position is below 50 and it is more than 40 steps from the player.
 
-The project also includes player/NPC attack costumes and victory/defeat backdrops. These are currently visual assets; the project does not yet implement the round timer, combat, weapon behavior, NPC opponent logic, level progression, or rank system. Player movement logic is also unfinished.
+The project also includes player/NPC attack costumes and victory/defeat backdrops. These are currently visual assets. The project does not yet implement the round timer, combat, weapon behavior, complete NPC opponent behavior, level progression, or rank system.
 
 Open `HYPERKILL.sb3` in the Scratch editor to view or continue developing the project.
